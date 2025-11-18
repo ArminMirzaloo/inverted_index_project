@@ -1,0 +1,69 @@
+// B-Tree Inverted Index
+digraph {
+	dpi=300 rankdir=TB
+	node [fontname=Helvetica fontsize=11 shape=box style="filled,rounded"]
+	edge [arrowhead=vee color="#444444"]
+	2109296335696 [label="continent | electricity | honest | night | serious" fillcolor="#fff9c4"]
+	2109294102800 [label="apartment | bill | carp" fillcolor="#fff9c4"]
+	2109272238336 [label="account\n[1,2,3]\nadventurou\n[1,2,3]\nalcohol\n[1,2,3]\namerican\n[1]" fillcolor="#e3f2fd"]
+	2109294102800 -> 2109272238336
+	2109292127888 [label="asia\n[1,2,3]\nautomatical\n[1,2,3]\navoid\n[1,2,3]\nbear\n[1,2,3]" fillcolor="#e3f2fd"]
+	2109294102800 -> 2109292127888
+	2109292446112 [label="brain\n[1,2,3]\nbreach\n[1,2,3]\nbuild\n[1,2,3]\nbuild\n[1,2,3]\nbusi\n[1,2,3]" fillcolor="#e3f2fd"]
+	2109294102800 -> 2109292446112
+	2109306854992 [label="celebrate\n[1,2,3]\ncertain\n[1,2,3]\nclose\n[1,2,3]\ncoherent\n[1,2,3]\ncoherent\n[1,2,3]\ncomfort\n[1,2,3]" fillcolor="#e3f2fd"]
+	2109294102800 -> 2109306854992
+	2109296335696 -> 2109294102800
+	2109292448464 [label="culture | decemb | discov" fillcolor="#fff9c4"]
+	2109292446336 [label="contract\n[1,2,3]\ncost\n[1,2,3]\ncountry\n[1,2,3]\ncourse\n[1,2,3]" fillcolor="#e3f2fd"]
+	2109292448464 -> 2109292446336
+	2109292215888 [label="dance\n[1,2,3]\nday\n[1,2,3]\ndayton\n[1]" fillcolor="#e3f2fd"]
+	2109292448464 -> 2109292215888
+	2109292124048 [label="deduct\n[1]\ndevelop\n[1]\ndifferent\n[1]" fillcolor="#e3f2fd"]
+	2109292448464 -> 2109292124048
+	2109292461456 [label="drink\n[1]\ndrive\n[1]\neasy\n[1]\neducate\n[1]" fillcolor="#e3f2fd"]
+	2109292448464 -> 2109292461456
+	2109296335696 -> 2109292448464
+	2109294286592 [label="fami | food | germany" fillcolor="#fff9c4"]
+	2109290018432 [label="england\n[1,2,3]\nenglish\n[1,2,3]\nenglish\n[1,2,3]\nespecial\n[1,2,3]\neurope\n[1]\neve\n[1]\nexperience\n[1]" fillcolor="#e3f2fd"]
+	2109294286592 -> 2109290018432
+	2109294103440 [label="fascinate\n[1,2,3]\nfeel\n[1,2,3]\nfirework\n[1,2,3]\nfluctuate\n[1,2,3]" fillcolor="#e3f2fd"]
+	2109294286592 -> 2109294103440
+	2109303865040 [label="fortunate\n[1,2,3]\nfrance\n[1,2,3]\nfriend\n[1,2,3]\ngerman\n[1,2,3]" fillcolor="#e3f2fd"]
+	2109294286592 -> 2109303865040
+	2109306925392 [label="get\n[1,2,3]\ngood\n[1,2,3]\ngoose\n[1,2,3]\nholiday\n[1,2,3]" fillcolor="#e3f2fd"]
+	2109294286592 -> 2109306925392
+	2109296335696 -> 2109294286592
+	2109292445888 [label="international | learn | meal" fillcolor="#fff9c4"]
+	2109296661328 [label="hotdog\n[1,2,3]\nimportant\n[1,2,3]\nincome\n[1,2,3]\nintend\n[1,2,3]\nintend\n[1,2,3]\ninterest\n[1,2,3]" fillcolor="#e3f2fd"]
+	2109292445888 -> 2109296661328
+	2109294286416 [label="invoice\n[1,2,3]\nita\n[1,2,3]\njanuary\n[1]\njapan\n[1]" fillcolor="#e3f2fd"]
+	2109292445888 -> 2109294286416
+	2109289509120 [label="little\n[1]\nlive\n[1]\nlondon\n[1]\nlot\n[1]\nlove\n[1]\nlucky\n[1]" fillcolor="#e3f2fd"]
+	2109292445888 -> 2109289509120
+	2109296263024 [label="mexico\n[1]\nmidnight\n[1]\nmoney\n[1]\nmonth\n[1]\nnew\n[1]" fillcolor="#e3f2fd"]
+	2109292445888 -> 2109296263024
+	2109296335696 -> 2109292445888
+	2109296327520 [label="outside | phone | rememb" fillcolor="#fff9c4"]
+	2109290019248 [label="normal\n[1]\noccasion\n[1]\nohio\n[1]\nold\n[1]\nordinary\n[1]" fillcolor="#e3f2fd"]
+	2109296327520 -> 2109290019248
+	2109292367456 [label="panama\n[1]\nparent\n[1]\nparty\n[1]\npay\n[1]\npeople\n[1]" fillcolor="#e3f2fd"]
+	2109296327520 -> 2109292367456
+	2109289509424 [label="potato\n[1,2,3]\nprepare\n[1,2,3]\nprobab\n[1,2,3]" fillcolor="#e3f2fd"]
+	2109296327520 -> 2109289509424
+	2109307160176 [label="rent\n[1,2,3]\nsalad\n[1,2,3]\nsample\n[2,3]\nsample\n[2,3]\nsentence\n[2,3]\nsentence\n[3]" fillcolor="#e3f2fd"]
+	2109296327520 -> 2109307160176
+	2109296335696 -> 2109296327520
+	2109307160400 [label="take | travel | usual | world" fillcolor="#fff9c4"]
+	2109323755888 [label="skill\n[1,2,3]\nsmall\n[1,2,3]\nsocial\n[1,2,3]\nspecial\n[1,2,3]\nstart\n[1,2,3]\nstudent\n[1]" fillcolor="#e3f2fd"]
+	2109307160400 -> 2109323755888
+	2109292497840 [label="teenag\n[1,2,3]\ntell\n[1,2,3]\ntext\n[1,2,3]\ntext\n[1,2,3]\ntransf\n[1,2,3]" fillcolor="#e3f2fd"]
+	2109307160400 -> 2109292497840
+	2109307160624 [label="trouble\n[1,2,3]\ntruth\n[1,2,3]\ntypical\n[1]" fillcolor="#e3f2fd"]
+	2109307160400 -> 2109307160624
+	2109290038864 [label="wat\n[1,2,3]\nway\n[1,2,3]\nwire\n[1,2,3]\nword\n[1,2,3]\nword\n[1,2,3]\nwork\n[1,2,3]" fillcolor="#e3f2fd"]
+	2109307160400 -> 2109290038864
+	2109306925840 [label="wrong\n[1,2,3]\nyear\n[1]\nyoung\n[1]" fillcolor="#e3f2fd"]
+	2109307160400 -> 2109306925840
+	2109296335696 -> 2109307160400
+}
